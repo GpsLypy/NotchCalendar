@@ -1,17 +1,19 @@
-# NotchCalendar 4.4.5
+# NotchCalendar 4.4.6
 
 ## 简体中文
 
-- 智能截图结果卡默认 8 秒后自动关闭，可在截图设置里自定义时长。鼠标停在卡片上时会暂停计时。
-- 再次框选时可看到已钉住的截图，框进选区的贴图部分会保存到新截图里。
-- 修复截图浮层失去焦点后可能一直转圈的问题。框选时可按 Esc、再次按截图快捷键，或在截图面板点击「取消」。
+- 优化智能截图和区域截图。快捷键更快进入框选，松开鼠标后再抓取画面，减少忙碌界面上的等待。
+- 改善截图浮层的焦点交接。截图失败或超时后可以重新发起。
+- 减少刘海和桌面小伙伴重复判断鼠标位置的开销，系统分享面板只在点击「更多分享方式」时打开。
+- 普通截图在点击「复制文字」时才开始识别。专用文字识别和翻译仍会立即处理。
 
 支持 macOS 15 及以上、Apple 芯片与 Intel Mac。本版使用临时签名，请手动覆盖安装。
 
 ## English
 
-- The Smart Screenshot result card closes after 8 seconds by default. Set your own duration in screenshot settings. Hover over the card to pause the timer.
-- Pinned screenshots stay visible during the next region capture. Any part inside the selection is included in the new image.
-- Fixed a screenshot session that could stay busy after its overlay lost focus. Press Esc, press the screenshot shortcut again, or choose Cancel in the screenshot panel.
+- Smart Screenshot and region capture show the selection overlay sooner. Capture starts when you release the mouse, reducing the wait on busy screens.
+- Improved focus handling for the capture overlay. Start a new capture after a failure or timeout.
+- Reduced repeated pointer hit testing for the notch and desktop companion. The system share picker opens when you choose More Sharing Options.
+- Regular screenshots recognize text when you choose Copy Text. Dedicated text recognition and translation still run immediately.
 
 Supports macOS 15 or later on Apple silicon and Intel Macs. This ad-hoc signed build requires manual installation.
