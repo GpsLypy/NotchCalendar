@@ -1,19 +1,19 @@
-# NotchCalendar 4.4.7
+# NotchCalendar 4.5.0
 
 ## 简体中文
 
-- 截图编辑器新增区域与画笔打码，可选三种马赛克颗粒。截图可选择仅复制到剪贴板，也可指定保存目录。
-- 修复刘海 AI 工作台打开 MCP 服务时，窗口两侧出现灰色遮罩的问题。
-- 简化授权读取失败后的恢复步骤。
-- 刘海歌词会在空拍时保留上一句，跳回歌曲开头时随播放位置更新。
+- 整理图片压缩结果区。「另存副本」成为主操作，与「查看文件」同高并排，支持复制完整的压缩图片，并可清空当前图片和结果。
+- 修复刘海文件暂存的清空确认在面板外出现灰色遮罩的问题。
+- 修复刘海内嵌 DeepSeek 连续发送时输入框有时未收起的问题。
+- 剪贴板历史支持调整文字大小。截图框选支持键盘微调。
 
 支持 macOS 15 及以上、Apple 芯片与 Intel Mac。本版使用临时签名，请手动覆盖安装。
 
 ## English
 
-- The screenshot editor offers rectangle and brush pixelation with three mosaic sizes. Copy screenshots directly to the clipboard or choose a save folder.
-- Fixed gray shading outside the notch when opening the MCP service editor in AI Workbench.
-- Simplified the recovery steps after license access fails.
-- The notch holds the previous lyric through timed gaps and follows the playback position when you seek back.
+- Image compression now puts Save a copy and View file on the same row. Save a copy is the primary action. You can copy the compressed image or clear the current image and result.
+- Fixed gray shading outside the notch when confirming a File Tray clear.
+- Fixed an issue where the embedded DeepSeek composer could stay expanded after a follow-up message.
+- Clipboard History supports adjustable text size. Screenshot selections support keyboard adjustments.
 
 Supports macOS 15 or later on Apple silicon and Intel Macs. This ad-hoc signed build requires manual installation.
