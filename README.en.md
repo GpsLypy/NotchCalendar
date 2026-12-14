@@ -4,15 +4,15 @@
 
 Calendar, focus, tasks, files, notes, music, translation, AI and everyday tools in a native macOS workspace. Open the notch panel, switch tools, and continue in the full workspace when you need more room.
 
-[简体中文](README.md) · [Website](https://sweetchoice.cn/item/notchcalendar) · [Download 4.5.2](https://github.com/GpsLypy/NotchCalendar/releases/tag/v4.5.2) · [Release notes](RELEASE_NOTES.md) · [Report an issue](https://github.com/GpsLypy/NotchCalendar/issues)
+[简体中文](README.md) · [Website](https://sweetchoice.cn/item/notchcalendar) · [Download 4.5.4](https://github.com/GpsLypy/NotchCalendar/releases/tag/v4.5.4) · [Release notes](RELEASE_NOTES.md) · [Report an issue](https://github.com/GpsLypy/NotchCalendar/issues)
 
 macOS 15+ · Apple silicon & Intel · 简体中文 / English · 7-day trial · CNY 9.90 lifetime license
 
-## Current interface
+## Screenshots from 4.3.11
 
-![Current Focus panel with timer, task label and focus controls](images/current-4.3.11/focus.png)
+![Focus panel with timer, task label and focus controls](images/current-4.3.11/focus.png)
 
-Screenshots exported on November 18, 2026 from the current production views using isolated demo content. These are offscreen native view renders, not photographs of a physical notch. UI text in the images is Simplified Chinese; English is also supported. AI quotas, tasks and system readings are examples.
+These offscreen views from version 4.3.11 were captured on November 18, 2026. The Chinese interface uses sample tasks, quotas and system readings.
 
 | Calendar & upcoming events | Tasks |
 | --- | --- |
@@ -39,11 +39,11 @@ The last two images show AI page content without the outer notch toolbar. [Image
 - **Capture and monitor:** screenshots, recording and meeting transcription; CPU, memory, disk and network information.
 - **Make it yours:** light or dark workspace, optional translucent materials, adjustable notch size, searchable tool library and display selection.
 
-## Latest release: 4.5.2
+## NotchCalendar 4.5.4 · Build 230
 
-Updated segmented controls throughout settings, workspaces, and notch panels with an underlined selection, keyboard navigation, and a menu for narrow layouts.
+Reduced background work during focus timers and meeting transitions. Fixed unresponsive pages and unintended navigation after interrupted or reversed notch swipes.
 
-[DMG](https://github.com/GpsLypy/NotchCalendar/releases/download/v4.5.2/NotchCalendar-4.5.2-macos.dmg) · [ZIP](https://github.com/GpsLypy/NotchCalendar/releases/download/v4.5.2/NotchCalendar-4.5.2-macos.zip) · [SHA-256](https://github.com/GpsLypy/NotchCalendar/releases/download/v4.5.2/SHA256SUMS.txt) · [All releases](https://github.com/GpsLypy/NotchCalendar/releases)
+[DMG](https://github.com/GpsLypy/NotchCalendar/releases/download/v4.5.4/NotchCalendar-4.5.4-macos.dmg) · [ZIP](https://github.com/GpsLypy/NotchCalendar/releases/download/v4.5.4/NotchCalendar-4.5.4-macos.zip) · [SHA-256](https://github.com/GpsLypy/NotchCalendar/releases/download/v4.5.4/SHA256SUMS.txt) · [All releases](https://github.com/GpsLypy/NotchCalendar/releases)
 
 ## Install and first launch
 
@@ -60,5 +60,7 @@ Enter your Mac administrator password; Terminal does not show characters as you 
 ## License, privacy and permissions
 
 The current app is closed source. CNY 9.90 is a one-time lifetime purchase, including future versions; payment requires an author-issued activation code. Send your receipt and installation ID to **498988598@qq.com**. Historical MIT versions retain their original license; see [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+Local tools work before calendar access is granted. Choose Connect Calendar in setup or calendar settings to request access. If you decline, you can enable it later in System Settings under Privacy & Security.
 
 Calendar, microphone, screen recording and other permissions are requested for the corresponding features. Third-party AI and translation send submitted content to the configured provider and may require an account or API credentials. Local OCR does not automatically submit recognized text to translation websites. Optional AI components currently target Apple silicon. Actual service login, live APIs, native interactions, external displays, Intel hardware and sustained performance still require device acceptance.

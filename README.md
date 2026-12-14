@@ -4,15 +4,15 @@
 
 从 Mac 顶部展开日历、专注、待办、文件、便笺、音乐、翻译、AI 和常用工具。轻量操作留在刘海里，需要更多空间时继续使用完整工作台。
 
-[English](README.en.md) · [官网](https://sweetchoice.cn/item/notchcalendar) · [下载 4.5.2](https://github.com/GpsLypy/NotchCalendar/releases/tag/v4.5.2) · [更新说明](RELEASE_NOTES.md) · [反馈问题](https://github.com/GpsLypy/NotchCalendar/issues)
+[English](README.en.md) · [官网](https://sweetchoice.cn/item/notchcalendar) · [下载 4.5.4](https://github.com/GpsLypy/NotchCalendar/releases/tag/v4.5.4) · [更新说明](RELEASE_NOTES.md) · [反馈问题](https://github.com/GpsLypy/NotchCalendar/issues)
 
 macOS 15+ · Apple 芯片与 Intel · 简体中文 / English · 7 天试用 · ¥9.9 永久买断
 
-## 最新界面
+## 历史界面示例（4.3.11）
 
-![新版专注界面：计时器、任务标题、模式和开始按钮](images/current-4.3.11/focus.png)
+![专注界面：计时器、任务标题、模式和开始按钮](images/current-4.3.11/focus.png)
 
-以下图片于 **2026-11-18** 从当前实际产品视图离屏导出，使用隔离的演示内容；不是实体刘海或桌面的实拍。应用支持中英文，图片展示中文版。AI 额度、任务与系统指标均为演示数据。
+图片于 2026 年 11 月 18 日从 4.3.11 的原生视图离屏导出。界面为简体中文，额度、任务与系统指标使用演示数据。
 
 | 日历与接下来的安排 | 待办与下一步 |
 | --- | --- |
@@ -39,11 +39,11 @@ macOS 15+ · Apple 芯片与 Intel · 简体中文 / English · 7 天试用 · �
 - **采集与监控**：截图、录屏和会议录音转写，查看 CPU、内存、磁盘与网络状态。
 - **按习惯调整**：浅色或深色工作台、可选半透明材质，自定义刘海尺寸、搜索功能库和显示屏。
 
-## 最新版本：4.5.2
+## NotchCalendar 4.5.4 · 构建 230
 
-设置、工作台与刘海面板的分段选择统一采用文字和下划线标记，支持键盘切换，窄栏自动收成菜单。
+降低专注计时和会议切换期间的后台开销，改善刘海横滑中断后页面无法点击和回拉时误翻页的问题。
 
-[DMG](https://github.com/GpsLypy/NotchCalendar/releases/download/v4.5.2/NotchCalendar-4.5.2-macos.dmg) · [ZIP](https://github.com/GpsLypy/NotchCalendar/releases/download/v4.5.2/NotchCalendar-4.5.2-macos.zip) · [SHA-256](https://github.com/GpsLypy/NotchCalendar/releases/download/v4.5.2/SHA256SUMS.txt) · [历史版本](https://github.com/GpsLypy/NotchCalendar/releases)
+[DMG](https://github.com/GpsLypy/NotchCalendar/releases/download/v4.5.4/NotchCalendar-4.5.4-macos.dmg) · [ZIP](https://github.com/GpsLypy/NotchCalendar/releases/download/v4.5.4/NotchCalendar-4.5.4-macos.zip) · [SHA-256](https://github.com/GpsLypy/NotchCalendar/releases/download/v4.5.4/SHA256SUMS.txt) · [历史版本](https://github.com/GpsLypy/NotchCalendar/releases)
 
 ## 安装与首次打开
 
@@ -60,5 +60,7 @@ sudo xattr -rd com.apple.quarantine "/Applications/NotchCalendar.app"
 ## 授权、隐私与权限
 
 当前应用为闭源发行。**¥9.9 一次买断，永久使用并包含未来版本更新**；付款后需联系作者领取激活码，不会自动激活。将付款记录与安装标识发送至 **498988598@qq.com**。历史 MIT 版本保留原有许可，见 [LICENSE](LICENSE) 与 [历史许可声明](THIRD_PARTY_NOTICES.md)。
+
+首次启动时可以先使用本地功能。需要读取日程时，在引导或日历设置中选择连接日历，再按系统提示授权。拒绝后可在系统设置的隐私与安全性中重新允许。
 
 日历、麦克风、屏幕录制等权限按功能需要申请。第三方 AI 与翻译会将主动提交的内容发送至所配置的服务，可能需要账号或 API 凭证。本机 OCR 不会自动把识别文字提交给翻译网页。可选 AI 组件当前提供 Apple 芯片版。网页登录、真实 API、原生交互、外接屏、Intel 实机与长期性能仍有待实机验收。
